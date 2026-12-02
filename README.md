@@ -1,45 +1,103 @@
-## Hi, I'm Talbi Firas
+# Hi, I'm Talbi Firas 👋
 
-AI & Robotics enthusiast focused on humanoid robotics, machine learning, and intelligent autonomous systems.
+### AI Engineer | Machine Learning & Deep Learning | RAG & Agentic AI
 
-🤖 Passionate about building intelligent systems at the intersection of Artificial Intelligence and Robotics.
+I'm a Master's student in **Lead Developer & AI at EEMI Paris**, with a Bachelor's degree in Applied Mathematics and Data Science from the Faculty of Sciences of Tunis.
 
-🧠 Interested in developing deep learning and NLP models that can understand, learn, and interact with human language and environments.
+I'm interested in designing and building intelligent systems, from understanding the mathematical foundations of machine learning algorithms to developing practical AI applications.
 
-⚙️ Exploring robotics control systems, computer vision, and embedded AI for intelligent decision-making in dynamic environments.
+My current interests include:
 
-🚀 Always motivated to learn, experiment, and collaborate on innovative AI-driven projects that bridge theory and real-world applications.
+- 🧠 **AI Engineering:** Machine Learning, Deep Learning, and Natural Language Processing.
+- 🔎 **LLM Systems:** Retrieval-Augmented Generation (RAG) and Agentic AI architectures.
+- ☁️ **Cloud & DevOps:** AI integration, deployment, and infrastructure.
+- 🤖 **Robotics:** Motion planning, control systems, and intelligent autonomous systems.
 
-## Currently
-- Advancing skills in artificial intelligence with focus on deep learning, NLP, and robotics
-- Working on machine learning systems with attention to reliability, performance, and real-world applicability
-- Exploring humanoid robotics, motion control, and perception systems for autonomous agents
+I enjoy understanding how things work under the hood and implementing solutions from scratch whenever possible.
 
-## 💻 Tech Stack:
+---
 
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white)
-![Scikit--Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+## 🚀 What I'm Currently Exploring
 
-## 📊 Stats
+- Designing reliable AI systems and exploring RAG architectures.
+- Understanding and developing agentic AI workflows.
+- Exploring the intersection of AI Engineering, Cloud, and DevOps.
+- Improving my software engineering and system design skills.
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=talbifiras7&theme=radical" />
-</p>
+## 🛠️ Tech Stack
 
-## 🌐 Connect with me
+**Programming Languages**
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/talbi-firas-06bb3625b/">
-    <img src="https://skillicons.dev/icons?i=linkedin" height="40" />
-  </a>
+\
 
-  <a href="mailto:talbifiras@ieee.org">
-    <img src="https://skillicons.dev/icons?i=gmail" height="40" />
-  </a>
-</p>
+
+**AI & Machine Learning**
+
+
+
+\
+
+
+**Data Science & Scientific Computing**
+
+\
+
+
+**Tools & Version Control**
+
+\
+
+
+---
+
+## 🔬 Featured Projects
+
+### 🤖 Stable Bipedal Walking Controller
+
+Development of a stable walking controller for a humanoid robot based on Kajita's method.
+
+- Linear Inverted Pendulum Model (LIPM).
+- Zero Moment Point (ZMP) trajectory planning.
+- Preview Control.
+- Forward and Inverse Kinematics.
+
+[View Repository](https://github.com/talbifiras7/stable-biped-walking-controller-kajita-method)
+
+### 🔤 BPE Tokenizer — From Scratch
+
+Implementation of a Byte Pair Encoding tokenizer in Python to understand the foundations of modern language-model tokenization.
+
+- Dynamic vocabulary construction.
+- Iterative subword merging.
+- Text encoding and decoding.
+
+[View Repository](https://github.com/talbifiras7/bpe_tokenizer)
+
+---
+
+## 🏆 Achievements & Community
+
+- 🥇 **1st Place — Tech Revive 2.0 (2025):** Developed a functional Braille printer prototype using electronic waste.
+- 🥉 **3rd Place — InnoSpeed 3.0 (2025):** Solved challenges involving IoT and Artificial Intelligence.
+
+**IEEE Student Branch — Faculty of Sciences of Tunis**
+
+- Treasurer, IEEE SIGHT Group (2025–2026).
+- Vice President, IEEE Computer Society Chapter (2023–2024).
+
+---
+
+## 📊 GitHub Statistics
+
+\<p align="center">
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=talbifiras7&show_icons=true&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api?username=talbifiras7\&show_icons=true\&theme=github_dark\&hide_border=true)" />
+&#x20; \<img height="165" src="[https://github-readme-streak-stats.herokuapp.com/?user=talbifiras7&theme=github-dark-blue&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=talbifiras7\&theme=github-dark-blue\&hide_border=true)" />
+\</p>
+
+---
+
+## 🌐 Let's Connect
+
+\<p align="left">   \<a href="[https://www.linkedin.com/in/talbi-firas-06bb3625b/](https://www.linkedin.com/in/talbi-firas-06bb3625b/)">     \<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" height="40" alt="LinkedIn" />   \</a>   \&nbsp;   \<a href="mailto\:talbifiras\@ieee.org">     \<img src="[https://skillicons.dev/icons?i=gmail](https://skillicons.dev/icons?i=gmail)" height="40" alt="Email" />   \</a>   \&nbsp;   \<a href="[https://github.com/talbifiras7](https://github.com/talbifiras7)">     \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" height="40" alt="GitHub" />   \</a> \</p>
+
+*Always learning, building, and exploring new ways to turn ideas into real-world solutions.*
