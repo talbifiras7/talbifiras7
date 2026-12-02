@@ -24,29 +24,31 @@ I enjoy understanding how things work under the hood and implementing solutions 
 - Exploring the intersection of AI Engineering, Cloud, and DevOps.
 - Improving my software engineering and system design skills.
 
+---
+
 ## 🛠️ Tech Stack
 
 **Programming Languages**
 
-\
-
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 
 **AI & Machine Learning**
 
-
-
-\
-
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 
 **Data Science & Scientific Computing**
 
-\
-
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white)
 
 **Tools & Version Control**
 
-\
-
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ---
 
@@ -89,15 +91,27 @@ Implementation of a Byte Pair Encoding tokenizer in Python to understand the fou
 
 ## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=talbifiras7&show_icons=true&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api?username=talbifiras7\&show_icons=true\&theme=github_dark\&hide_border=true)" />
-&#x20; \<img height="165" src="[https://github-readme-streak-stats.herokuapp.com/?user=talbifiras7&theme=github-dark-blue&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=talbifiras7\&theme=github-dark-blue\&hide_border=true)" />
-\</p>
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=talbifiras7&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=talbifiras7&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
+</p>
 
 ---
 
 ## 🌐 Let's Connect
 
-\<p align="left">   \<a href="[https://www.linkedin.com/in/talbi-firas-06bb3625b/](https://www.linkedin.com/in/talbi-firas-06bb3625b/)">     \<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" height="40" alt="LinkedIn" />   \</a>   \&nbsp;   \<a href="mailto\:talbifiras\@ieee.org">     \<img src="[https://skillicons.dev/icons?i=gmail](https://skillicons.dev/icons?i=gmail)" height="40" alt="Email" />   \</a>   \&nbsp;   \<a href="[https://github.com/talbifiras7](https://github.com/talbifiras7)">     \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" height="40" alt="GitHub" />   \</a> \</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/talbi-firas-06bb3625b/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:talbifiras@ieee.org">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://github.com/talbifiras7">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
 
-*Always learning, building, and exploring new ways to turn ideas into real-world solutions.*
+<p align="center">
+  <i>Always learning, building, and exploring new ways to turn ideas into real-world solutions.</i>
+</p>
